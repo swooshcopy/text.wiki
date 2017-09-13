@@ -1,0 +1,3 @@
+Welcome to the text wiki!
+
+This is the place where we put the style guides....
